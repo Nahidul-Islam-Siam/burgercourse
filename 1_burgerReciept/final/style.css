@@ -1,6 +1,6 @@
 .reciept {
   /* need to set a bg color otherwise it renders black */
-  background-color: white;
+  background-color: pink;
   border: 1px solid black;
   width: 400px;
   min-height: 400px;
